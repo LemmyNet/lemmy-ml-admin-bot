@@ -3,7 +3,7 @@ variables:
 
 steps:
   prettier_check:
-    image: jauderho/prettier:3.9.10-alpine
+    image: jauderho/prettier:3.10.3-alpine
     commands:
       - prettier --no-config --arrow-parens avoid -c .
     when:
